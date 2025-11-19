@@ -1,0 +1,10 @@
+# Python compiled files
+__pycache__/
+*.pyc
+*.pyo
+
+# Model Files (These are generated and should not be stored on Git)
+sinhala_model.pkl
+
+# Data file (Usually too large to store on GitHub)
+# sinhala_corpus.txt
